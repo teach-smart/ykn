@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Sweet Lover Kayaa chlm ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(-45deg,#ff9a9e,#fad0c4,#ffdde1,#ffc3a0);
+    background-size:400% 400%;
+    animation:bgMove 10s ease infinite;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    position:relative;
+    width:90%;
+    max-width:700px;
+    padding:40px;
+    text-align:center;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    color:white;
+    box-shadow:0 0 25px rgba(255,255,255,0.3);
+    animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+    margin-bottom:20px;
+    font-size:2.8rem;
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.08);}
+}
+
+.letter{
+    font-size:1.2rem;
+    line-height:1.8;
+    animation:typewriter 5s steps(120,end);
+}
+
+.signature{
+    margin-top:25px;
+    font-size:1.4rem;
+    font-weight:bold;
+    color:#fff8dc;
+}
+
+.heart{
+    position:absolute;
+    color:#ff3366;
+    font-size:25px;
+    animation:float 8s linear infinite;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh) scale(0);
+        opacity:0;
+    }
+    10%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120px) scale(1.5);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>❤️ My Dearest Love ❤️</h1>
+
+    <div class="letter">
+        My Love,<br><br>
+
+        Every day with you feels like a beautiful dream that I never want to wake up from.
+        Your smile brightens my darkest days, your voice brings peace to my heart,
+        and your love makes my life complete.
+
+        Thank you for being my happiness, my comfort, and my greatest blessing.
+        No matter where life takes us, my heart will always belong to you.
+
+        You are the reason I smile a little bigger, laugh a little louder,
+        and love a little deeper every single day.
+
+        I love you more than words can ever express. ❤️
+    </div>
+
+    <div class="signature">
+        Forever Yours ❤️
+    </div>
+</div>
+
+<script>
+function createHeart(){
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (Math.random() * 4 + 4) + "s";
+    heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
